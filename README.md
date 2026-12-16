@@ -2,6 +2,10 @@
 
 Walk away from a long Claude Code task. Your iPhone tells you when it's done, when Claude is waiting for you, and lets you approve its permission requests with a tap.
 
+<img src="question.png" alt="A question from Claude in the kweenkl app, with answer buttons" width="320" align="right">
+
+**Free, open source, two commands.** [kweenkl.com/claude-code](https://kweenkl.com/claude-code/)
+
 - **Done**: a push when a turn that took more than a minute finishes, with Claude's last words.
 - **Waiting**: a push when Claude needs your permission or your input.
 - **Away mode**: `/kweenkl:away` sends permission requests to your phone. Tap *Allow*, *Allow for session* or *Deny*, or write a few words to tell Claude what to do instead. The usual prompt stays in the terminal too: answer wherever you are, the first answer wins. Nothing is ever approved without you.
