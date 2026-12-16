@@ -2,6 +2,12 @@
 
 Walk away from a long Claude Code task. Your iPhone tells you when it's done, when Claude is waiting for you, and lets you approve its permission requests with a tap.
 
+![Claude Code wants to delete a folder; the question arrives in the kweenkl app, Deny is tapped from the phone, nothing is deleted and Claude says why](https://raw.githubusercontent.com/antoinedelorme/kweenkl-claude-code/main/media/demo.gif)
+
+<sub>A real Claude Code session; the kweenkl app runs in the iOS Simulator. [Watch with sound](https://kweenkl.com/claude-code/demo.mp4).</sub>
+
+**Free, open source, two commands.** [kweenkl.com/claude-code](https://kweenkl.com/claude-code/)
+
 - **Done**: a push when a turn that took more than a minute finishes, with Claude's last words.
 - **Waiting**: a push when Claude needs your permission or your input.
 - **Away mode**: `/kweenkl:away` sends permission requests to your phone. Tap *Allow*, *Allow for session* or *Deny*, or write a few words to tell Claude what to do instead. The usual prompt stays in the terminal too: answer wherever you are, the first answer wins. Nothing is ever approved without you.
@@ -37,7 +43,7 @@ Already have a decision channel? `/kweenkl:setup channel <webhook URL>` uses it 
 
 ## Settings
 
-Stored in `~/.config/kweenkl/claude-code.json`. Change them with `/kweenkl:test min_seconds 120`, or with `python3 bin/kweenkl.py config <key> <value>`:
+Stored in `~/.config/kweenkl/claude-code.json`. Change them with `/kweenkl:test min_seconds 120`, or with `python3 plugins/kweenkl/bin/kweenkl.py config <key> <value>`:
 
 | Key | Default | Meaning |
 |---|---|---|
