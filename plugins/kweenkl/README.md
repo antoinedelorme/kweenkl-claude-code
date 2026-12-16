@@ -1,27 +1,27 @@
 # kweenkl for Claude Code
 
-Walk away from a long Claude Code task. Your iPhone tells you when it's done, when Claude is waiting for you, and lets you approve its permission requests with a tap.
+kweenkl is one iPhone inbox for your agents, workflows and scripts. The Claude Code plugin sends updates when a long task finishes or Claude is waiting, and lets you answer permission requests with a tap.
 
-![Claude Code wants to delete a folder; the question arrives in the kweenkl app, Deny is tapped from the phone, nothing is deleted and Claude says why](https://raw.githubusercontent.com/antoinedelorme/kweenkl-claude-code/main/media/demo.gif)
+![Claude Code asks to delete a folder, the owner taps Deny in kweenkl and the terminal reports that the command did not run](https://raw.githubusercontent.com/antoinedelorme/kweenkl-claude-code/main/media/demo.gif)
 
-<sub>A real Claude Code session; the kweenkl app runs in the iOS Simulator. [Watch with sound](https://kweenkl.com/claude-code/demo.mp4).</sub>
+<sub>A real Claude Code session with kweenkl in the iOS Simulator. [Watch with sound](https://kweenkl.com/claude-code/demo.mp4).</sub>
 
-**Free, open source, two commands.** [kweenkl.com/claude-code](https://kweenkl.com/claude-code/)
+**MIT plugin. Five channels free in the app.** [kweenkl.com/claude-code](https://kweenkl.com/claude-code/)
 
 - **Done**: a push when a turn that took more than a minute finishes, with Claude's last words.
 - **Waiting**: a push when Claude needs your permission or your input.
-- **Away mode**: `/kweenkl:away` sends permission requests to your phone. Tap *Allow*, *Allow for session* or *Deny*, or write a few words to tell Claude what to do instead. The usual prompt stays in the terminal too: answer wherever you are, the first answer wins. Nothing is ever approved without you.
+- **Away mode**: `/kweenkl:away` sends permission requests to your phone. Tap *Allow*, *Allow for session* or *Deny*. The terminal prompt stays open. The first answer wins. The plugin grants approval only after an explicit Allow or Allow for session tap.
 - **Ask on phone**: when you're away, Claude can ask you a real question (2–6 choices) and wait for your tap.
 
 ### kweenkl or Remote Control?
 
-Claude Code's own Remote Control lets the Claude app follow a session started with `--remote-control`, approve its prompts and push you when it needs you. If that's all you need, use it. kweenkl is for when Claude Code isn't the only thing running:
+If you only need Claude Code approvals, its built-in Remote Control does that. kweenkl is for everything else you run, too.
 
 - **One app for everything**: Claude Code next to Codex or Gemini CLI, cron jobs, CI, n8n, Zapier, Make, and the Claude and ChatGPT apps. One channel per project, with history, search and charts.
 - **Any session**: nothing to start differently; the plugin works in every session, and on a remote machine or in CI with one environment variable.
 - **Questions from anything**: any script or agent can ask you a question with choices and wait for your tap, with one HTTP request.
 
-Notifications go to a *decision channel* in the free [kweenkl](https://kweenkl.com) iPhone app. Nothing else leaves your machine: the plugin sends the project folder name, Claude's last message, and, in away mode, the command or file it asks to touch.
+Notifications go to a *decision channel* in the [kweenkl](https://kweenkl.com) iPhone app. Five channels are free, with no account or subscription. A one-time purchase unlocks more channels. Nothing else leaves your machine: the plugin sends the project folder name, Claude's last message, and, in away mode, the command or file it asks to touch.
 
 ## Install
 
@@ -69,3 +69,5 @@ Stored in `~/.config/kweenkl/claude-code.json`. Change them with `/kweenkl:test 
 ## License
 
 MIT
+
+Claude Code is a product of Anthropic; this plugin is not affiliated with or endorsed by Anthropic.
