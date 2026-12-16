@@ -1,0 +1,10 @@
+{
+  "name": "kweenkl",
+  "version": "0.1.0",
+  "description": "Get a push on your iPhone when Claude Code finishes or waits for you, and approve its permission requests from your phone while you're away.",
+  "author": { "name": "kweenkl", "url": "https://kweenkl.com" },
+  "homepage": "https://kweenkl.com",
+  "repository": "https://github.com/antoinedelorme/kweenkl-claude-code",
+  "license": "MIT",
+  "keywords": ["notifications", "push", "iphone", "approvals", "human-in-the-loop"]
+}

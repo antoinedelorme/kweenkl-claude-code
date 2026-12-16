@@ -1,0 +1,15 @@
+{
+  "name": "kweenkl",
+  "description": "kweenkl for Claude Code: push notifications on your iPhone and approvals from your phone.",
+  "owner": { "name": "kweenkl", "url": "https://kweenkl.com" },
+  "plugins": [
+    {
+      "name": "kweenkl",
+      "source": "./plugins/kweenkl",
+      "description": "Get a push on your iPhone when Claude Code finishes or waits for you, and approve its permission requests from your phone while you're away.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": ["notifications", "push", "iphone", "approvals", "human-in-the-loop"]
+    }
+  ]
+}
