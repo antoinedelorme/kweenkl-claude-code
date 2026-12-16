@@ -1,17 +1,69 @@
 {
   "hooks": {
     "UserPromptSubmit": [
-      { "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/bin/kweenkl.py\" hook UserPromptSubmit", "timeout": 10 } ] }
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "timeout": 10,
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/bin/kweenkl.py",
+              "hook",
+              "UserPromptSubmit"
+            ]
+          }
+        ]
+      }
     ],
     "Stop": [
-      { "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/bin/kweenkl.py\" hook Stop", "timeout": 30 } ] }
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "timeout": 30,
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/bin/kweenkl.py",
+              "hook",
+              "Stop"
+            ]
+          }
+        ]
+      }
     ],
     "Notification": [
-      { "matcher": "permission_prompt|idle_prompt|elicitation_dialog",
-        "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/bin/kweenkl.py\" hook Notification", "timeout": 30 } ] }
+      {
+        "matcher": "permission_prompt|idle_prompt|elicitation_dialog",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "timeout": 30,
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/bin/kweenkl.py",
+              "hook",
+              "Notification"
+            ]
+          }
+        ]
+      }
     ],
     "PermissionRequest": [
-      { "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/bin/kweenkl.py\" hook PermissionRequest", "timeout": 900 } ] }
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "timeout": 900,
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/bin/kweenkl.py",
+              "hook",
+              "PermissionRequest"
+            ]
+          }
+        ]
+      }
     ]
   }
 }
