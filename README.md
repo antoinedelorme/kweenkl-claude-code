@@ -2,7 +2,9 @@
 
 Walk away from a long Claude Code task. Your iPhone tells you when it's done, when Claude is waiting for you, and lets you approve its permission requests with a tap.
 
-<img src="question.png" alt="A question from Claude in the kweenkl app, with answer buttons" width="320" align="right">
+![Claude Code asks for permission, the question arrives in the kweenkl app, Allow is tapped, Claude runs the tests and the result arrives on the phone](media/demo.gif)
+
+<sub>A real Claude Code session; the kweenkl app runs in the iOS Simulator.</sub>
 
 **Free, open source, two commands.** [kweenkl.com/claude-code](https://kweenkl.com/claude-code/)
 

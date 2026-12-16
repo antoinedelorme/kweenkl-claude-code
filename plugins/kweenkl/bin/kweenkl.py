@@ -212,7 +212,9 @@ def describe_tool(name, tool_input):
     ti = tool_input if isinstance(tool_input, dict) else {}
     if name == "Bash":
         cmd = ti.get("command", "")
-        return clip(ti.get("description") or cmd, 200), cmd
+        desc = ti.get("description")
+        summary = f"{desc}\n$ {clip(cmd, 160)}" if desc else f"$ {clip(cmd, 200)}"
+        return summary, cmd
     if name in ("Edit", "Write", "MultiEdit", "NotebookEdit", "Read"):
         path = ti.get("file_path") or ti.get("notebook_path") or ""
         detail = ti.get("new_string") or ti.get("content") or ""
@@ -254,6 +256,8 @@ def hook_notification(event, cfg):
     if kind not in ("", "permission_prompt", "idle_prompt", "elicitation_dialog"):
         return
     if kind == "permission_prompt":
+        if cfg.get("away"):
+            return  # the PermissionRequest hook already asked on the phone
         # Only when the turn has run long enough that nobody is probably watching.
         elapsed = turn_seconds(event)
         if elapsed is not None and elapsed < float(cfg.get("min_seconds", 60)):
@@ -278,7 +282,7 @@ def hook_permission_request(event, cfg):
     }
     if detail and detail.strip():
         ask["detail"] = clip(detail, 2000)
-    res = send(cfg, f"Claude wants to run: {summary}\n\nAnswer here, or write what to do instead.",
+    res = send(cfg, f"{summary}\n\nAnswer here, or write what to do instead.",
                title=f"🔐 {project_name(event)} · {name}", priority="high", ask=ask)
     url = (res.get("question") or {}).get("answer_url")
     if not url:
